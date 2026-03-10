@@ -122,4 +122,5 @@ Instead of manually analyzing spreadsheets, decision-makers can now quickly unde
  4. product popularity
 
  5. payment preferences.
+    
 Ultimately, this project demonstrates how Business Intelligence tools like Power BI can convert raw data into powerful insights that support smarter business decisions.
